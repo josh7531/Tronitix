@@ -26,7 +26,7 @@ function Footer({ route }) {
         </div>
         <div>
           <h4>Contact</h4>
-          <a href="mailto:tronitix.official@gmail.com">tronitix.official@gmail.com</a>
+          <a href="mailto:support@tronitix.in">support@tronitix.in</a>
           <a href={`${homePath}#contact`}>Start a conversation <span aria-hidden="true">↗</span></a>
         </div>
       </div>

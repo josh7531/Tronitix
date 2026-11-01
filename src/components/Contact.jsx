@@ -59,7 +59,7 @@ function Contact() {
 
           <div className="contact-detail">
             <Mail />
-            <a href="mailto:tronitix.official@gmail.com">tronitix.official@gmail.com</a>
+            <a href="mailto:support@tronitix.in">support@tronitix.in</a>
           </div>
         </div>
 

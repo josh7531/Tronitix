@@ -72,7 +72,7 @@ try {
     const html = createPage(template, route, markup, metadata, structuredData)
     const destination = route === '/'
       ? path.join(outputDirectory, 'index.html')
-      : path.join(outputDirectory, 'projects', 'index.html')
+      : path.join(outputDirectory, route.slice(1), 'index.html')
 
     await mkdir(path.dirname(destination), { recursive: true })
     await writeFile(destination, html)

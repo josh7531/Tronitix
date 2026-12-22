@@ -320,3 +320,19 @@ footer { padding: 58px 0 23px; border-top: 1px solid rgba(255, 255, 255, .08); c
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Dedicated service landing pages */
+.service-detail-page { min-height: 72vh; background: #101a2b; }
+.service-back { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 34px; }
+.service-detail-hero { max-width: 850px; padding: 28px 0 54px; }
+.service-detail-hero h1 { margin: 14px 0 18px; color: var(--ink); font-size: clamp(2.5rem, 6vw, 4.6rem); letter-spacing: -.06em; line-height: 1.05; }
+.service-detail-intro { max-width: 740px; margin: 0 0 26px; color: #c2cde0; font-size: clamp(1.05rem, 2vw, 1.2rem); line-height: 1.8; }
+.service-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.service-detail-panel { padding: clamp(23px, 4vw, 34px); border: 1px solid var(--line); border-radius: 17px; background: #141f32; }
+.service-detail-panel h2, .service-detail-cta h2 { margin: 12px 0; color: var(--ink); font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.04em; }
+.service-detail-panel p, .service-detail-cta p { color: #b5c2d7; line-height: 1.8; }
+.service-detail-panel ul { display: grid; gap: 13px; margin: 18px 0 0; padding-left: 20px; color: #c2cde0; line-height: 1.65; }
+.service-detail-cta { margin-top: 20px; padding: clamp(24px, 4vw, 38px); border: 1px solid var(--line); border-radius: 17px; background: #141f32; }
+.service-detail-cta p { margin-bottom: 22px; }
+@media (max-width: 700px) { .service-detail-grid { grid-template-columns: 1fr; } .service-detail-hero { padding-top: 10px; } }

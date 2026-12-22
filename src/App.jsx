@@ -11,6 +11,7 @@ import Process from './components/Process'
 import Team from './components/Team'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import GuidesPage from './components/GuidesPage'
 import { products, services, team, capabilityItems, processSteps } from './data/siteData'
 import { createStructuredData, pageMetadata, servicePages } from './seo'
 
@@ -99,7 +100,7 @@ function App({ initialRoute } = {}) {
           <ServicePage service={servicePages[pageMetadata[route].service]} />
         )}
 
-        {route !== '/' && route !== '/projects' && (
+        {route !== '/' && route !== '/projects' && route !== '/guides' && route !== '/guides/how-to-choose-final-year-engineering-project' && (
           <section className="section not-found">
             <div className="container">
               <span className="eyebrow">404 · PAGE NOT FOUND</span>

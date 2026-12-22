@@ -77,7 +77,7 @@ export const servicePages = {
   'final-year-projects': {
     title: 'Final-Year Project Development for Engineering Students',
     intro: 'Searching for a final-year project development company? Tronitix helps engineering students plan and develop practical hardware and software projects, including embedded systems, IoT, PCB-based prototypes and application development. Based in Nagercoil, Tamil Nadu, we work with students to shape project ideas into demonstrable engineering solutions.',
-    items: ["Final-year ECE, EEE, ECE and related engineering project development","Embedded systems, Arduino, ESP32 and microcontroller projects","IoT, sensor-based and wireless monitoring prototypes","PCB design support, electronics integration and testing","Web applications, mobile applications and software projects","Project documentation guidance and prototype demonstration support"],
+    items: ["Final-year CSE, IT, ECE, EEE and related engineering project development","Embedded systems, Arduino, ESP32 and microcontroller projects","IoT, sensor-based and wireless monitoring prototypes","PCB design support, electronics integration and testing","Web applications, mobile applications and software projects","Project documentation guidance and prototype demonstration support"],
     focus: 'We start by understanding the student’s department, project requirements, budget and academic evaluation criteria. The scope and deliverables are agreed before development. Students should understand their implementation and follow their institution’s rules for project work.'
   },
   'workshops-webinars': {
@@ -133,7 +133,10 @@ export function createStructuredData(route, products, services) {
       'Internet of Things',
       'Custom software development',
       'Robotics',
-      'Product engineering'
+      'Product engineering',
+      'Final-year engineering project development',
+      'PCB design',
+      'Engineering project prototyping'
     ],
     ...(services?.length ? {
       hasOfferCatalog: {

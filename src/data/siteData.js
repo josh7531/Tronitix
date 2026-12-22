@@ -90,7 +90,7 @@ export const services = [
   ['Hardware Prototyping', 'From concept to prototype, we develop electronic systems with rapid iteration and testing.', Cpu],
   ['IoT Integration', 'We connect devices, data and software into useful, connected technology ecosystems.', Network],
   ['System Integration', 'We connect existing systems with new technologies to create unified workflows.', CircuitBoard],
-  ['Final Year Project Development', 'Final-year engineering project development support across hardware, PCB, embedded systems, IoT and software prototypes.', GraduationCap],
+  ['Final Year Projects', 'Final-year engineering project development support across hardware, PCB, embedded systems, IoT and software prototypes.', GraduationCap],
   ['Workshops & Webinars', 'Practical technology sessions designed to help learners build real engineering and development skills.', FlaskConical]
 ]
 

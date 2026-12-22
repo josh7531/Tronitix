@@ -8,7 +8,7 @@ function Hero() {
         <div className="hero-copy">
           <span className="eyebrow"><span className="eyebrow-dot" /> ENGINEERING WHAT’S NEXT</span>
           <h1>Ideas deserve to become <span>real things.</span></h1>
-          <p>We believe ideas deserve to become real things. We bring hardware, software and connected technology together to turn ambitious concepts into practical products.</p>
+          <p>Tronitix is a project development company in Nagercoil, Tamil Nadu, building hardware, PCB, embedded systems, IoT and custom software solutions. We also support final-year engineering project development, helping students turn practical ideas into working prototypes.</p>
           <div className="hero-actions">
             <a className="btn" href="#contact">Let’s build something <ArrowRight size={18} aria-hidden="true" /></a>
             <a className="text-link" href="#products">Explore our work <ArrowDown size={16} aria-hidden="true" /></a>

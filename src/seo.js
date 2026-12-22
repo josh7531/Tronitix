@@ -2,9 +2,19 @@ const siteUrl = 'https://tronitix.in'
 
 export const pageMetadata = {
   '/': {
-    title: 'Hardware, IoT & Software Engineering in Tamil Nadu | Tronitix',
-    description: 'Tronitix engineers custom hardware, embedded systems, IoT products and software in Tamil Nadu, taking ideas from concept to tested prototype.',
+    title: 'Project Development Company in Tamil Nadu | Tronitix',
+    description: 'Looking for a project development company? Tronitix builds final-year engineering projects, hardware, PCB, embedded, IoT and software solutions in Nagercoil, Tamil Nadu and across India.',
     canonical: `${siteUrl}/`
+  },
+  '/guides': {
+    title: 'Engineering Project Guides for Students | Tronitix',
+    description: 'Practical engineering project guides covering topic selection, feasibility, planning and development for CSE, IT, ECE and EEE students.',
+    canonical: `${siteUrl}/guides/`
+  },
+  '/guides/how-to-choose-final-year-engineering-project': {
+    title: 'How to Choose a Final-Year Engineering Project | Tronitix',
+    description: 'Learn how to choose a final-year engineering project by checking problem relevance, department fit, feasibility, budget, timeline and measurable objectives.',
+    canonical: `${siteUrl}/guides/how-to-choose-final-year-engineering-project/`
   },
   '/projects': {
     title: 'Hardware, IoT & Software Projects | Tronitix',
@@ -36,8 +46,8 @@ export const pageMetadata = {
     service: 'system-integration'
   },
   '/services/final-year-projects': {
-    title: 'Final-Year Engineering Projects | Tronitix',
-    description: 'Prototype-oriented hardware, embedded, IoT and software development support for engineering students and researchers.',
+    title: 'Final Year Project Development Company | Tronitix',
+    description: 'Tronitix supports final-year engineering project development in hardware, PCB, embedded systems, IoT and software, from project planning to prototype and demonstration in Tamil Nadu.',
     canonical: `${siteUrl}/services/final-year-projects/`,
     service: 'final-year-projects'
   },
@@ -75,10 +85,10 @@ export const servicePages = {
     focus: 'We identify system boundaries and data flows, connect the required components, and test the integrated workflow.'
   },
   'final-year-projects': {
-    title: 'Final-Year Engineering Projects',
-    intro: 'Build a project that demonstrates a real engineering idea. Tronitix supports prototype-oriented student and research projects across hardware and software domains.',
-    items: ["Embedded systems and microcontroller projects","IoT and sensor-based prototypes","Software applications and dashboards","Prototype integration and demonstration support"],
-    focus: 'Project scope, implementation and deliverables should be agreed with the student and their academic requirements before development begins.'
+    title: 'Final-Year Project Development for Engineering Students',
+    intro: 'Searching for a final-year project development company? Tronitix helps engineering students plan and develop practical hardware and software projects, including embedded systems, IoT, PCB-based prototypes and application development. Based in Nagercoil, Tamil Nadu, we work with students to shape project ideas into demonstrable engineering solutions.',
+    items: ["Final-year CSE, IT, ECE, EEE and related engineering project development","Embedded systems, Arduino, ESP32 and microcontroller projects","IoT, sensor-based and wireless monitoring prototypes","PCB design support, electronics integration and testing","Web applications, mobile applications and software projects","Project documentation guidance and prototype demonstration support"],
+    focus: 'We start by understanding the student’s department, project requirements, budget and academic evaluation criteria. The scope and deliverables are agreed before development. Students should understand their implementation and follow their institution’s rules for project work.'
   },
   'workshops-webinars': {
     title: 'Technology Workshops & Webinars',
@@ -133,7 +143,10 @@ export function createStructuredData(route, products, services) {
       'Internet of Things',
       'Custom software development',
       'Robotics',
-      'Product engineering'
+      'Product engineering',
+      'Final-year engineering project development',
+      'PCB design',
+      'Engineering project prototyping'
     ],
     ...(services?.length ? {
       hasOfferCatalog: {

@@ -4,6 +4,7 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Products from './components/Products'
 import ProjectsPage from './components/ProjectsPage'
+import ServicePage from './components/ServicePage'
 import Services from './components/Services'
 import Capabilities from './components/Capabilities'
 import Process from './components/Process'
@@ -11,7 +12,7 @@ import Team from './components/Team'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { products, services, team, capabilityItems, processSteps } from './data/siteData'
-import { createStructuredData, pageMetadata } from './seo'
+import { createStructuredData, pageMetadata, servicePages } from './seo'
 
 const getRoute = () => window.location.pathname.replace(/\/+$/, '') || '/'
 
@@ -92,6 +93,10 @@ function App({ initialRoute } = {}) {
 
         {route === '/projects' && (
           <ProjectsPage products={products} navigate={navigate} />
+        )}
+
+        {pageMetadata[route]?.service && (
+          <ServicePage service={servicePages[pageMetadata[route].service]} />
         )}
 
         {route !== '/' && route !== '/projects' && (

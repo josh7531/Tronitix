@@ -41,10 +41,16 @@ export function createStructuredData(route, products, services) {
       postalCode: '629001',
       addressCountry: 'IN'
     },
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: 'Tamil Nadu, India'
-    },
+    areaServed: [
+      {
+        '@type': 'AdministrativeArea',
+        name: 'Tamil Nadu'
+      },
+      {
+        '@type': 'Country',
+        name: 'India'
+      }
+    ],
     knowsAbout: [
       'Hardware prototyping',
       'Embedded systems',

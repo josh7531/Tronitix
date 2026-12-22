@@ -10,11 +10,87 @@ export const pageMetadata = {
     title: 'Hardware, IoT & Software Projects | Tronitix',
     description: 'Explore Tronitix engineering projects, from embedded hardware and connected IoT prototypes to custom software and AI-assisted systems.',
     canonical: `${siteUrl}/projects/`
+  },
+  '/services/custom-software-development': {
+    title: 'Custom Software Development | Tronitix',
+    description: 'Custom web applications, business platforms, dashboards and APIs designed around your workflows and operational requirements.',
+    canonical: `${siteUrl}/services/custom-software-development/`,
+    service: 'custom-software-development'
+  },
+  '/services/hardware-prototyping': {
+    title: 'Hardware Prototyping & PCB Design | Tronitix',
+    description: 'Electronics prototyping, PCB-oriented development and hardware integration for proof-of-concept products and connected devices.',
+    canonical: `${siteUrl}/services/hardware-prototyping/`,
+    service: 'hardware-prototyping'
+  },
+  '/services/iot-integration': {
+    title: 'IoT Development & Integration | Tronitix',
+    description: 'Connected devices, sensor data, monitoring dashboards and device-to-cloud workflows for practical IoT systems.',
+    canonical: `${siteUrl}/services/iot-integration/`,
+    service: 'iot-integration'
+  },
+  '/services/system-integration': {
+    title: 'System Integration | Tronitix',
+    description: 'Integration of existing systems, devices, APIs and software into connected workflows.',
+    canonical: `${siteUrl}/services/system-integration/`,
+    service: 'system-integration'
+  },
+  '/services/final-year-projects': {
+    title: 'Final-Year Engineering Projects | Tronitix',
+    description: 'Prototype-oriented hardware, embedded, IoT and software development support for engineering students and researchers.',
+    canonical: `${siteUrl}/services/final-year-projects/`,
+    service: 'final-year-projects'
+  },
+  '/services/workshops-webinars': {
+    title: 'Technology Workshops & Webinars | Tronitix',
+    description: 'Practical learning sessions covering technology, engineering and software development skills.',
+    canonical: `${siteUrl}/services/workshops-webinars/`,
+    service: 'workshops-webinars'
+  }
+}
+
+export const servicePages = {
+  'custom-software-development': {
+    title: 'Custom Software Development',
+    intro: 'Software should fit the way your organisation works. Tronitix designs and develops tailored digital systems, from web applications and dashboards to APIs and management platforms.',
+    items: ["Business and workflow-focused web applications","Management systems and dashboards","API development and system integration","Responsive interfaces for desktop and mobile"],
+    focus: 'We begin by understanding the problem, map the required workflows, design the system, then build and test the software around the agreed requirements.'
+  },
+  'hardware-prototyping': {
+    title: 'Hardware Prototyping & PCB Design',
+    intro: 'Turn an electronics concept into a testable prototype. Tronitix works across electronic systems, component integration and iterative hardware development.',
+    items: ["Electronics and embedded hardware prototypes","PCB design and development support","Sensor, actuator and peripheral integration","Prototype testing and refinement"],
+    focus: 'The work moves from requirements and architecture through component selection, prototype assembly, integration and validation.'
+  },
+  'iot-integration': {
+    title: 'IoT Development & Integration',
+    intro: 'Connect physical devices with useful data and software. Tronitix develops IoT workflows that bring together sensors, embedded devices, connectivity and monitoring interfaces.',
+    items: ["Sensor-based connected devices","Device-to-dashboard data workflows","Monitoring interfaces and alerts","Device and software integration"],
+    focus: 'We define what needs to be measured, select suitable sensing and connectivity approaches, then integrate the device and monitoring workflow.'
+  },
+  'system-integration': {
+    title: 'System Integration',
+    intro: 'When devices and software need to work together, integration matters. Tronitix connects system components into a coordinated workflow based on the project requirements.',
+    items: ["Hardware and software integration","API and application connectivity","Device-to-platform workflows","Integration testing and troubleshooting"],
+    focus: 'We identify system boundaries and data flows, connect the required components, and test the integrated workflow.'
+  },
+  'final-year-projects': {
+    title: 'Final-Year Engineering Projects',
+    intro: 'Build a project that demonstrates a real engineering idea. Tronitix supports prototype-oriented student and research projects across hardware and software domains.',
+    items: ["Embedded systems and microcontroller projects","IoT and sensor-based prototypes","Software applications and dashboards","Prototype integration and demonstration support"],
+    focus: 'Project scope, implementation and deliverables should be agreed with the student and their academic requirements before development begins.'
+  },
+  'workshops-webinars': {
+    title: 'Technology Workshops & Webinars',
+    intro: 'Learn by exploring practical technology concepts. Tronitix conducts workshops and webinars intended to help learners build engineering and development skills.',
+    items: ["Practical technology learning sessions","Hardware, IoT and software topics","Guided demonstrations and exercises","Sessions for students and learners"],
+    focus: 'Topics, duration, format and learning outcomes are planned according to the audience and session requirements.'
   }
 }
 
 export function createStructuredData(route, products, services) {
   const isProjectsPage = route === '/projects'
+  const servicePage = pageMetadata[route]?.service ? servicePages[pageMetadata[route].service] : null
   const canonical = pageMetadata[route]?.canonical ?? `${siteUrl}/`
   const title = pageMetadata[route]?.title ?? pageMetadata['/'].title
   const description = pageMetadata[route]?.description ?? pageMetadata['/'].description
@@ -30,7 +106,7 @@ export function createStructuredData(route, products, services) {
       width: 113,
       height: 114
     },
-    email: 'tronitix.official@gmail.com',
+    email: 'support@tronitix.in',
     telephone: '+91 9489309512',
     description: 'Tronitix engineers custom hardware, embedded systems, IoT products and software in Tamil Nadu.',
     address: {
@@ -41,10 +117,16 @@ export function createStructuredData(route, products, services) {
       postalCode: '629001',
       addressCountry: 'IN'
     },
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: 'Tamil Nadu, India'
-    },
+    areaServed: [
+      {
+        '@type': 'AdministrativeArea',
+        name: 'Tamil Nadu'
+      },
+      {
+        '@type': 'Country',
+        name: 'India'
+      }
+    ],
     knowsAbout: [
       'Hardware prototyping',
       'Embedded systems',
@@ -111,6 +193,14 @@ export function createStructuredData(route, products, services) {
         publisher: { '@id': `${siteUrl}/#organization` },
         inLanguage: 'en-IN'
       },
+      ...(servicePage ? [{
+        '@type': 'Service',
+        '@id': `${canonical}#service`,
+        name: servicePage.title,
+        description,
+        provider: { '@id': `${siteUrl}/#organization` },
+        areaServed: ['Tamil Nadu', 'India']
+      }] : []),
       webpage
     ]
   }

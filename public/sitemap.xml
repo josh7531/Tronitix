@@ -2,14 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tronitix.in/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://tronitix.in/projects/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/custom-software-development/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/hardware-prototyping/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/iot-integration/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/system-integration/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/final-year-projects/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://tronitix.in/services/workshops-webinars/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>

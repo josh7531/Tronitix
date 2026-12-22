@@ -19,10 +19,10 @@ function Footer({ route }) {
         </div>
         <div>
           <h4>Services</h4>
-          <a href={`${homePath}#services`}>Software development</a>
-          <a href={`${homePath}#services`}>Hardware prototyping</a>
-          <a href={`${homePath}#services`}>IoT integration</a>
-          <a href={`${homePath}#services`}>Research & projects</a>
+          <a href="/services/custom-software-development/">Software development</a>
+          <a href="/services/hardware-prototyping/">Hardware & PCB prototyping</a>
+          <a href="/services/iot-integration/">IoT integration</a>
+          <a href="/services/final-year-projects/">Final-year projects</a>
         </div>
         <div>
           <h4>Contact</h4>

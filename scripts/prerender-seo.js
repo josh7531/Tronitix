@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outputDirectory = path.join(root, 'dist')
-const routes = ['/', '/projects']
+const routes = Object.keys((await import('../src/seo.js')).pageMetadata)
 
 function escapeAttribute(value) {
   return value

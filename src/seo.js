@@ -6,7 +6,17 @@ export const pageMetadata = {
     description: 'Looking for a project development company? Tronitix builds final-year engineering projects, hardware, PCB, embedded, IoT and software solutions in Nagercoil, Tamil Nadu and across India.',
     canonical: `${siteUrl}/`
   },
-  '/guides': {\n    title: 'Engineering Project Guides for Students | Tronitix',\n    description: 'Practical engineering project guides covering topic selection, feasibility, planning and development for CSE, IT, ECE and EEE students.',\n    canonical: `${siteUrl}/guides/`\n  },\n  '/guides/how-to-choose-final-year-engineering-project': {\n    title: 'How to Choose a Final-Year Engineering Project | Tronitix',\n    description: 'Learn how to choose a final-year engineering project by checking problem relevance, department fit, feasibility, budget, timeline and measurable objectives.',\n    canonical: `${siteUrl}/guides/how-to-choose-final-year-engineering-project/`\n  },\n  '/projects': {
+  '/guides': {
+    title: 'Engineering Project Guides for Students | Tronitix',
+    description: 'Practical engineering project guides covering topic selection, feasibility, planning and development for CSE, IT, ECE and EEE students.',
+    canonical: `${siteUrl}/guides/`
+  },
+  '/guides/how-to-choose-final-year-engineering-project': {
+    title: 'How to Choose a Final-Year Engineering Project | Tronitix',
+    description: 'Learn how to choose a final-year engineering project by checking problem relevance, department fit, feasibility, budget, timeline and measurable objectives.',
+    canonical: `${siteUrl}/guides/how-to-choose-final-year-engineering-project/`
+  },
+  '/projects': {
     title: 'Hardware, IoT & Software Projects | Tronitix',
     description: 'Explore Tronitix engineering projects, from embedded hardware and connected IoT prototypes to custom software and AI-assisted systems.',
     canonical: `${siteUrl}/projects/`

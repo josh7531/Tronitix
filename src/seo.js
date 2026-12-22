@@ -30,7 +30,7 @@ export function createStructuredData(route, products, services) {
       width: 113,
       height: 114
     },
-    email: 'tronitix.official@gmail.com',
+    email: 'support@tronitix.in',
     telephone: '+91 9489309512',
     description: 'Tronitix engineers custom hardware, embedded systems, IoT products and software in Tamil Nadu.',
     address: {

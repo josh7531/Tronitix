@@ -12,7 +12,7 @@ function Services({ services }) {
               <div className="card-icon"><Icon /></div>
               <h3>{title}</h3>
               <p>{text}</p>
-              <a href="#contact">Learn more <ArrowRight size={16} /></a>
+              <a href={`/services/${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}/`}>Learn more <ArrowRight size={16} /></a>
             </article>
           ))}
         </div>
